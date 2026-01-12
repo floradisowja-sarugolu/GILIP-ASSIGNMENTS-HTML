@@ -2,311 +2,261 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>My Portfolio</title>
+<title>Sarugolu Floradisowja | Portfolio</title>
 
 <style>
-body{
-    font-family: Arial, sans-serif;
-    background:#f3f4f6;
-    margin:0;
-    padding:0;
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f4f4;
+  line-height: 1.6;
 }
 
-header{
-    background:#1e40af;
-    color:white;
-    text-align:center;
-    padding:20px;
+header, footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
 }
 
-section{
-    background:white;
-    margin:20px auto;
-    padding:20px;
-    max-width:1100px;
-    border-radius:10px;
-    box-shadow:0 3px 8px rgba(0,0,0,0.1);
+nav {
+  background: #444;
+  text-align: center;
+  padding: 10px;
 }
 
-h2{
-    color:#1e3a8a;
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
 }
 
-table{
-    width:100%;
-    border-collapse:collapse;
-    margin-top:10px;
+main {
+  display: flex;
+  padding: 20px;
+  gap: 20px;
 }
 
-th, td{
-    border:1px solid #333;
-    padding:8px;
-    text-align:center;
+section {
+  flex: 3;
+  background: white;
+  padding: 20px;
+  border-radius: 5px;
 }
 
-th{
-    background:#e5e7eb;
+aside {
+  flex: 1;
+  background: #eaeaea;
+  padding: 15px;
+  border-radius: 5px;
 }
 
-tr:nth-child(even){
-    background:#f9fafb;
+article {
+  margin-bottom: 20px;
 }
 
-img{
-    border-radius:8px;
+figure {
+  text-align: center;
 }
 
-button{
-    padding:8px 14px;
-    background:#1e40af;
-    color:white;
-    border:none;
-    border-radius:5px;
-    cursor:pointer;
+figcaption {
+  font-style: italic;
 }
 
-small{
-    color:#555;
+canvas, svg, audio, video {
+  display: block;
+  margin: 10px 0;
 }
 </style>
 </head>
 
 <body>
 
+<!-- HEADER -->
 <header>
-<h1><strong>Floradisowja Sarugolu</strong></h1>
-<p><em>B.Tech Computer Science Student | Cloud & Web Enthusiast</em></p>
+  <h1>SARUGOLU FLORADISOWJA</h1>
+  <p>AWS Cloud & DevOps Enthusiast</p>
 </header>
 
-<!-- ABOUT -->
+<!-- NAVIGATION -->
+<nav>
+  <a href="#">Home</a>
+  <a href="#">Skills</a>
+  <a href="#">Projects</a>
+  <a href="#">Contact</a>
+</nav>
+
+<!-- MAIN CONTENT -->
+<main>
+
 <section>
-<h2><mark>About Me</mark></h2>
-<p>
-<b>Hello!</b> I am <strong>Floradisowja</strong>, a student passionate about
-<em>Web Development</em> and <mark>Cloud Computing</mark>.
-I believe <u>practice</u> makes you <strong>perfect</strong>.<br>
-Old way <del>confusing</del>, new way <ins>simple</ins>.
-</p>
-<p>
-Water Formula: H<sub>2</sub>O | Energy: E = mc<sup>2</sup>
-</p>
-<small>*Always eager to learn</small>
-</section>
+
+<!-- OBJECTIVE -->
+<article>
+  <header>
+    <h2>Objective</h2>
+  </header>
+  <section>
+    <p>
+      Motivated Computer Science Engineering student with strong hands-on
+      experience in AWS Cloud Services and DevOps tools including Docker,
+      Kubernetes, CloudFormation, and Terraform. Seeking an AWS Cloud Engineer
+      Internship.
+    </p>
+  </section>
+  <footer>
+    <p>Career Goal Statement</p>
+  </footer>
+</article>
+
+<!-- PROFILE IMAGE -->
+<figure>
+  <img src="https://via.placeholder.com/200" alt="Profile Photo">
+  <figcaption>Professional Profile</figcaption>
+</figure>
 
 <!-- EDUCATION -->
-<section>
-<h2>Education</h2>
-<table>
-<caption><strong>Academic Details</strong></caption>
-<tr>
-<th>Course</th>
-<th>Institute</th>
-<th>Year</th>
-</tr>
-<tr>
-<td>B.Tech (CSE)</td>
-<td>Aditya College of Engineering</td>
-<td>2022 – 2026</td>
-</tr>
-</table>
-</section>
+<article>
+  <h2>Education</h2>
+  <p><strong>B.Tech CSE</strong> – Aditya College of Engineering & Technology (CGPA: 8.68)</p>
+  <p><strong>Diploma CSE</strong> – International School of Technology & Sciences (88.18%)</p>
+</article>
 
 <!-- SKILLS -->
-<section>
-<h2>Technical Skills</h2>
-<table>
-<tr>
-<th rowspan="2">Skill</th>
-<th colspan="2">Level</th>
-</tr>
-<tr>
-<th>Theory</th>
-<th>Practical</th>
-</tr>
-<tr>
-<td>HTML</td>
-<td>Excellent</td>
-<td>Excellent</td>
-</tr>
-<tr>
-<td>CSS</td>
-<td>Good</td>
-<td>Good</td>
-</tr>
-<tr>
-<td>AWS</td>
-<td>Good</td>
-<td>Intermediate</td>
-</tr>
-</table>
-</section>
+<article>
+  <h2>Technical Skills</h2>
+
+  <section>
+    <h3>Cloud & DevOps</h3>
+    <p>AWS (EC2, S3, Lambda, IAM, RDS, DynamoDB, API Gateway, CloudWatch)</p>
+    <p>Docker, Kubernetes (Basic), Terraform, CloudFormation</p>
+  </section>
+
+  <section>
+    <h3>Programming</h3>
+    <p>Python, Java, C</p>
+  </section>
+
+  <section>
+    <h3>Databases</h3>
+    <p>SQL, DynamoDB</p>
+  </section>
+</article>
 
 <!-- PROJECTS -->
-<section>
-<h2>Projects</h2>
-<table>
-<thead>
-<tr>
-<th>Project</th>
-<th>Description</th>
-<th>Link</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>AI Resume Screening</td>
-<td>Automated resume evaluation using AWS</td>
-<td><a href="https://github.com">View</a></td>
-</tr>
-<tr>
-<td>AI TravelMate</td>
-<td>Smart travel assistant web app</td>
-<td><a href="https://github.com">View</a></td>
-</tr>
-</tbody>
-<tfoot>
-<tr>
-<th colspan="3">More projects coming soon</th>
-</tr>
-</tfoot>
-</table>
+<article>
+  <h2>Projects</h2>
+
+  <article>
+    <h3>Automated Resume Screening Platform</h3>
+    <p>
+      Serverless AWS-based resume processing system using Lambda, DynamoDB,
+      API Gateway, and S3.
+    </p>
+  </article>
+
+  <article>
+    <h3>AI TravelMate</h3>
+    <p>
+      AI-powered travel assistant using AWS, Google Cloud, Firebase, and AI APIs.
+    </p>
+  </article>
+</article>
+
+<!-- CANVAS DEMO -->
+<article>
+  <h2>Canvas Demonstration</h2>
+
+  <canvas id="rectCanvas" width="200" height="100" style="border:1px solid black;"></canvas>
+  <canvas id="circleCanvas" width="200" height="200" style="border:1px solid black;"></canvas>
+  <canvas id="lineCanvas" width="200" height="200" style="border:1px solid black;"></canvas>
+  <canvas id="textCanvas" width="300" height="100" style="border:1px solid black;"></canvas>
+</article>
+
+<!-- SVG -->
+<article>
+  <h2>SVG Graphics</h2>
+
+  <svg width="200" height="100">
+    <rect width="150" height="80" x="25" y="10" fill="green" stroke="black"/>
+  </svg>
+
+  <svg width="200" height="200">
+    <circle cx="100" cy="100" r="50" fill="orange" stroke="black"/>
+  </svg>
+
+  <svg width="200" height="200">
+    <line x1="20" y1="20" x2="180" y2="180" stroke="blue" stroke-width="2"/>
+  </svg>
+
+  <svg width="300" height="100">
+    <text x="50" y="50" font-size="30" fill="purple">Hello SVG!</text>
+  </svg>
+</article>
+
+<!-- MEDIA -->
+<article>
+  <h2>Media</h2>
+
+  <audio controls>
+    <source src="sample.mp3" type="audio/mpeg">
+  </audio>
+
+  <video width="320" height="240" controls>
+    <source src="sample.mp4" type="video/mp4">
+  </video>
+</article>
+
+<!-- CONTACT -->
+<article>
+  <h2>Contact</h2>
+  <address>
+    <p>Email: floradisowja@gmail.com</p>
+    <p>Phone: +91 9652689774</p>
+    <p>LinkedIn: linkedin.com/in/floradisowja-sarugolu-77ab74353</p>
+    <p>Location: Samalkota, Andhra Pradesh</p>
+  </address>
+</article>
+
 </section>
 
-<!-- CERTIFICATIONS -->
-<section>
-<h2>Certifications</h2>
-<table>
-<tr>
-<th>Certificate</th>
-<th>Provider</th>
-<th>Year</th>
-</tr>
-<tr>
-<td>AWS Cloud Fundamentals</td>
-<td>AWS Skill Builder</td>
-<td>2025</td>
-</tr>
-</table>
-</section>
+<!-- ASIDE -->
+<aside>
+  <h2>Quick Links</h2>
+  <p><a href="#">GitHub</a></p>
+  <p><a href="#">LinkedIn</a></p>
+  <p><a href="#">Certificates</a></p>
+</aside>
 
-<!-- PROFILE CARD -->
-<section>
-<h2>Profile Card</h2>
-<table>
-<tr>
-<th>Photo</th>
-<th>Details</th>
-</tr>
-<tr>
-<td><img src="https://via.placeholder.com/100"></td>
-<td>
-<b>Name:</b> Floradisowja<br>
-<em>Role:</em> Web & Cloud Learner<br>
-<mark>Open to internships</mark>
-</td>
-</tr>
-</table>
-</section>
+</main>
 
-<!-- CONTACT FORM -->
-<section>
-<h2>Contact Me</h2>
-<form>
-
-<table>
-<tr>
-<td>Name</td>
-<td><input type="text" required></td>
-</tr>
-
-<tr>
-<td>Email</td>
-<td><input type="email" required></td>
-</tr>
-
-<tr>
-<td>Password</td>
-<td><input type="password" minlength="6"></td>
-</tr>
-
-<tr>
-<td>Gender</td>
-<td>
-<input type="radio" name="g"> Male
-<input type="radio" name="g"> Female
-</td>
-</tr>
-
-<tr>
-<td>Skills</td>
-<td>
-<input type="checkbox"> HTML
-<input type="checkbox"> CSS
-<input type="checkbox"> JS
-</td>
-</tr>
-
-<tr>
-<td>Country</td>
-<td>
-<select>
-<option>India</option>
-<option>USA</option>
-<option>UK</option>
-</select>
-</td>
-</tr>
-
-<tr>
-<td>Message</td>
-<td><textarea rows="4"></textarea></td>
-</tr>
-
-<tr>
-<td>DOB</td>
-<td><input type="date"></td>
-</tr>
-
-<tr>
-<td>Age</td>
-<td><input type="number" min="18" max="60"></td>
-</tr>
-
-<tr>
-<td>Upload Resume</td>
-<td><input type="file"></td>
-</tr>
-
-<tr>
-<td>Theme Color</td>
-<td><input type="color"></td>
-</tr>
-
-<tr>
-<td>Satisfaction</td>
-<td><input type="range"></td>
-</tr>
-
-<tr>
-<td>Search</td>
-<td><input type="search"></td>
-</tr>
-
-<tr>
-<td colspan="2">
-<input type="hidden" value="USER001">
-<button type="submit">Send</button>
-<button type="reset">Reset</button>
-</td>
-</tr>
-
-</table>
-</form>
-</section>
-
-<footer style="text-align:center; padding:15px;">
-<small>© 2026 Floradisowja | Portfolio Website</small>
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Sarugolu Floradisowja</p>
 </footer>
+
+<!-- CANVAS SCRIPT -->
+<script>
+var r = document.getElementById("rectCanvas").getContext("2d");
+r.fillStyle = "blue";
+r.fillRect(20, 20, 150, 60);
+
+var c = document.getElementById("circleCanvas").getContext("2d");
+c.beginPath();
+c.arc(100, 100, 50, 0, 2 * Math.PI);
+c.fillStyle = "red";
+c.fill();
+
+var l = document.getElementById("lineCanvas").getContext("2d");
+l.moveTo(20, 20);
+l.lineTo(180, 180);
+l.stroke();
+
+var t = document.getElementById("textCanvas").getContext("2d");
+t.font = "30px Arial";
+t.fillText("Hello Canvas!", 50, 50);
+</script>
 
 </body>
 </html>
